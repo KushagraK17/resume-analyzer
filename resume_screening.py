@@ -288,8 +288,8 @@ for file_path in resume_folder.iterdir():
     time.sleep(5)
     result = final_score(job, parsed_resume) #llm caLL2
     #score and details
-    #acount chtgpt
-    # request bhejna shhur krega millions
+    #account chtgpt
+    # request bhejna shuru krega millions
     #chattgot server jam ho jayega
     time.sleep(5)
     print("Score:", result.score)
